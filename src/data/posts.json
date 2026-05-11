@@ -1,0 +1,657 @@
+{
+  "info": {
+    "count": 50
+  },
+  "records": [
+    {
+      "createdAt": "2026-01-15T13:53:30.315Z",
+      "deletedAt": null,
+      "id": "2ada6b1c-fe64-4661-b6bb-329640f992df",
+      "updatedAt": "2026-01-15T13:54:05.428Z",
+      "content": "In order to make the post, call the PUT /post/{id} with payload {\"status\": \"published\"}. All unpublished post will not be visible for everyone, only for the admin and post creator.",
+      "status": "published",
+      "title": "Instruction To Make Published Posts",
+      "user": {
+        "name": "Hans Yulian"
+      },
+      "userId": "ae36dab0-38e8-4b8d-9a76-dbe1f02669af"
+    },
+    {
+      "createdAt": "2026-01-19T05:51:41.185Z",
+      "deletedAt": null,
+      "id": "6643a32f-c197-42ee-910b-f40fd803948f",
+      "updatedAt": "2026-01-19T05:51:41.185Z",
+      "content": "blablablablebleble.",
+      "status": "published",
+      "title": "Post Pertama gw",
+      "user": {
+        "name": "Josh Doe"
+      },
+      "userId": "4f6b2df7-333c-40c5-a6d6-2fbc8ff59ad6"
+    },
+    {
+      "createdAt": "2026-01-19T05:56:13.069Z",
+      "deletedAt": null,
+      "id": "6269250f-04d7-4b12-930b-835b1c8d7983",
+      "updatedAt": "2026-01-19T05:56:13.069Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "Marvel"
+      },
+      "userId": "a150d187-6fe8-45a7-b1da-dc9109086b1d"
+    },
+    {
+      "createdAt": "2026-01-19T05:56:32.859Z",
+      "deletedAt": null,
+      "id": "21568fa6-eff4-4621-8266-36c2329b9187",
+      "updatedAt": "2026-01-19T05:56:32.859Z",
+      "content": "HALO NAMA AKUH JEMSI",
+      "status": "published",
+      "title": "KOH JIA QUAN = KOH",
+      "user": {
+        "name": "David Christian"
+      },
+      "userId": "a24125d9-ad5a-4233-9947-f8f57d4f2e9c"
+    },
+    {
+      "createdAt": "2026-01-19T05:49:23.169Z",
+      "deletedAt": null,
+      "id": "7d74b871-68b4-4095-bbe8-2f1c1a728b09",
+      "updatedAt": "2026-01-19T05:56:45.364Z",
+      "content": "We're no strangers to love You know the rules and so do I A full commitment's what I'm thinking of You wouldn't get this from any other guy I just wanna tell you how I'm feeling Gotta make you understand Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you We've known each other for so long Your heart's been aching, but you're too shy to say it Inside, we both know what's been going on We know the game and we're gonna play it And if you ask me how I'm feeling Don't tell me you're too blind to see Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you (Ooh, give you up) (Ooh, give you up) Never gonna give, never gonna give (Give you up) Never gonna give, never gonna give (Give you up) We've known each other for so long Your heart's been aching, but you're too shy to say it Inside, we both know what's been going on We know the game and we're gonna play it I just wanna tell you how I'm feeling Gotta make you understand Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you Never gonna give you up Never gonna let you down Never gonna run around and desert you Never gonna make you cry Never gonna say goodbye Never gonna tell a lie and hurt you",
+      "status": "published",
+      "title": "Mi Bombo",
+      "user": {
+        "name": "James Koh"
+      },
+      "userId": "3a931367-dc78-4b71-96a4-a35b2fd426aa"
+    },
+    {
+      "createdAt": "2026-01-19T05:59:37.025Z",
+      "deletedAt": null,
+      "id": "20fe750e-4458-40ca-bd61-418362c6c705",
+      "updatedAt": "2026-01-19T05:59:37.025Z",
+      "content": "Suatu siang yang panas di jam pelajaran terakhir, kelas XI-IPA 2 sedang berjuang melawan rasa kantuk. Di depan kelas, Pak Bambang, guru Fisika yang terkenal killer tapi logis, sedang berapi-api menjelaskan Hukum Newton. Suasana hening. Hanya ada suara kipas angin yang berputar malas dan suara spidol Pak Bambang yang berdecit di papan tulis. Tiba-tiba, Pak Bambang berhenti menulis. Ia membalikkan badan, menatap seluruh kelas dengan tatapan tajam, lalu matanya terkunci pada satu siswa di pojok belakang yang sedang melamun menatap jendela. Itu Udin. 'Udin!' teriak Pak Bambang. Udin terlonjak kaget, nyaris jatuh dari kursinya. 'Siap! Hadir, Pak! Saya tidak tidur, sumpah!' Pak Bambang memicingkan mata. 'Saya tidak tanya kamu tidur atau tidak. Saya mau tanya materi. Coba kamu jelaskan, kenapa kalau kita naik motor lalu direm mendadak, tubuh kita akan terdorong ke depan?' Satu kelas menahan napas. Semua tahu jawabannya adalah Inersia atau Hukum I Newton. Tapi Udin adalah Udin, siswa yang isi kepalanya sering random. Udin diam sejenak, berpikir keras, mengerutkan dahi seolah sedang menghitung rumus nuklir. Lalu dengan wajah sangat serius dan penuh percaya diri, dia menjawab: 'Itu terjadi karena niat kita memang mau maju ke depan, Pak. Kalau direm, motornya berhenti, tapi jiwa kita tetap ingin move on menuju masa depan yang lebih cerah.' Hening selama tiga detik. Lalu, Budi, teman sebangku Udin nyeletuk pelan tapi terdengar satu kelas, 'Itu Fisika woy, bukan curhat putus cinta!' Pak Bambang yang tadinya mau marah, malah tertawa kecil sambil geleng-geleng kepala. 'Teori kamu bagus buat status WhatsApp, Din. Tapi di rapor nanti, nilai Fisika kamu yang akan 'direm mendadak' kalau jawabannya begitu terus.' Satu kelas tertawa terbahak-bahak. Kantuk pun hilang seketika, meski Udin masih bingung kenapa jawabannya salah.",
+      "status": "published",
+      "title": "Hukum Newton dan Masalah Hati",
+      "user": {
+        "name": "haha"
+      },
+      "userId": "897462af-3c95-4fac-8ffb-fb8ad02ccd79"
+    },
+    {
+      "createdAt": "2026-01-19T06:01:18.195Z",
+      "deletedAt": null,
+      "id": "a75af922-e542-406e-b496-46d06c355a87",
+      "updatedAt": "2026-01-19T06:01:18.195Z",
+      "content": "This is the post content. by Fil",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "Filbert"
+      },
+      "userId": "85f27ac2-9989-4d93-ba46-504a045c127f"
+    },
+    {
+      "createdAt": "2026-01-19T06:01:28.970Z",
+      "deletedAt": null,
+      "id": "9bcdf07e-5a22-4492-88a1-5a6f8e0188d0",
+      "updatedAt": "2026-01-19T06:01:28.970Z",
+      "content": "Percobaan pertama",
+      "status": "published",
+      "title": "Jordan 23's First Post",
+      "user": {
+        "name": "Jordan 23"
+      },
+      "userId": "bf183e42-7832-4b5b-aa17-f8e59360cffe"
+    },
+    {
+      "createdAt": "2026-01-19T06:03:58.269Z",
+      "deletedAt": null,
+      "id": "1fad8090-00ac-47f9-bcdf-34ef5d6e2aa1",
+      "updatedAt": "2026-01-19T06:03:58.269Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "chrisAlgo"
+      },
+      "userId": "d0b1d2cc-7371-44e4-935f-dcad01060267"
+    },
+    {
+      "createdAt": "2026-01-19T06:04:16.247Z",
+      "deletedAt": null,
+      "id": "e5bd64d7-d660-4f78-bbb0-1bbc8d8a21dc",
+      "updatedAt": "2026-01-19T06:04:16.247Z",
+      "content": "man utd jago.",
+      "status": "published",
+      "title": "Peter First Post",
+      "user": {
+        "name": "Peter Aldrin"
+      },
+      "userId": "c8cb662b-8951-4d25-aeee-d305d1e0b90c"
+    },
+    {
+      "createdAt": "2026-01-19T06:07:49.906Z",
+      "deletedAt": null,
+      "id": "e86a66fa-6afe-44b4-95d8-424276dd90d7",
+      "updatedAt": "2026-01-19T06:07:49.906Z",
+      "content": "i always love youu, my only hearts only on you (). next time aku bakal lebih dengerin kamuu dan ngga akan bohongin kamu lagiii. nanti aku bakal hapusin foto foto lama aku sama dia biar kamuu nya juga percaya klo aku udahh nggaa ada hubungan apa apa lagi sama diaa, just friend and i dont have any feels about her anymoree. But seriously i dont mean to hurt ur feelings, i feels guilty if i dont talks to you about meet her... Thank youuu yaa () udah ngasi kesempatan aku ngga bakal ngecewain () lagiii, i love youuu",
+      "status": "published",
+      "title": "Ceritanya di telpon temen gw ggr lagi brek ama pacarnya trus gw bantuin pas gw lagi buang hajat",
+      "user": {
+        "name": "Marvel"
+      },
+      "userId": "a150d187-6fe8-45a7-b1da-dc9109086b1d"
+    },
+    {
+      "createdAt": "2026-01-19T06:09:03.395Z",
+      "deletedAt": null,
+      "id": "3d75d521-dc5b-4cc4-99fa-f4ed629d5509",
+      "updatedAt": "2026-01-19T06:09:03.395Z",
+      "content": "pertama kali ni",
+      "status": "published",
+      "title": "First time",
+      "user": {
+        "name": "Adhyo"
+      },
+      "userId": "7b04f3be-07cc-497c-8cc3-361f4deb68f2"
+    },
+    {
+      "createdAt": "2026-01-19T06:05:30.966Z",
+      "deletedAt": null,
+      "id": "95fb7d55-fd17-4cc9-b604-935d50340901",
+      "updatedAt": "2026-01-19T06:19:24.595Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "Ini sudah diupdate",
+      "user": {
+        "name": "Yemim"
+      },
+      "userId": "e6e4e207-c3e1-45ff-a171-2bd5839691f4"
+    },
+    {
+      "createdAt": "2026-01-19T06:09:12.871Z",
+      "deletedAt": null,
+      "id": "d8f1ab28-1a37-42f6-a8b6-d9d5fdc09c54",
+      "updatedAt": "2026-01-19T06:09:12.871Z",
+      "content": "API testing is a crucial part of modern software development. It ensures that your endpoints work correctly, handle errors gracefully, and return the expected data. In this post, we'll explore best practices for testing REST APIs, including authentication flows, error handling, and data validation. What are your thoughts on API testing? Leave a comment below!",
+      "status": "published",
+      "title": "The Art of API Testing",
+      "user": {
+        "name": "haha"
+      },
+      "userId": "897462af-3c95-4fac-8ffb-fb8ad02ccd79"
+    },
+    {
+      "createdAt": "2026-01-19T06:09:20.183Z",
+      "deletedAt": null,
+      "id": "6f1777a7-57ea-4eb6-b3d1-e16e0edac9b9",
+      "updatedAt": "2026-01-19T06:09:20.183Z",
+      "content": "API testing is a crucial part of modern software development. It ensures that your endpoints work correctly, handle errors gracefully, and return the expected data. In this post, we'll explore best practices for testing REST APIs, including authentication flows, error handling, and data validation. What are your thoughts on API testing? Leave a comment below!",
+      "status": "published",
+      "title": "The Art of API Testing",
+      "user": {
+        "name": "haha"
+      },
+      "userId": "897462af-3c95-4fac-8ffb-fb8ad02ccd79"
+    },
+    {
+      "createdAt": "2026-01-19T06:10:57.539Z",
+      "deletedAt": null,
+      "id": "b585e693-4423-4315-9cb4-a61c56d779e5",
+      "updatedAt": "2026-01-19T06:10:57.539Z",
+      "content": "Kumaha barudak?",
+      "status": "published",
+      "title": "Hello World",
+      "user": {
+        "name": "NA"
+      },
+      "userId": "d66d6240-20ae-4e8a-8ac1-20b4442f9ec3"
+    },
+    {
+      "createdAt": "2026-01-19T06:18:11.485Z",
+      "deletedAt": null,
+      "id": "d1e48c2e-216b-4c7e-901e-183edcc2d43b",
+      "updatedAt": "2026-01-19T06:20:28.815Z",
+      "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi scelerisque libero ut massa faucibus, a rutrum est consequat. Proin sit amet metus non ligula maximus maximus. Vestibulum at lectus finibus, sagittis odio at, pulvinar odio. Donec lobortis dapibus rutrum. Nullam mattis nisl a est efficitur cursus. Nunc ultricies et arcu eu molestie. Vivamus placerat tincidunt massa, eu elementum tortor aliquam ut. Pellentesque quis accumsan erat, et iaculis mauris. Aenean a est dui. Etiam eleifend dolor non fermentum congue. Praesent a dui in dolor lacinia congue. Vivamus vitae odio ullamcorper erat auctor placerat et vel lacus. Aenean placerat risus eu sollicitudin lobortis. Duis dapibus fermentum dui at porta. Proin dapibus mi eget volutpat dapibus. Suspendisse semper leo ultricies dapibus accumsan. Aliquam sed viverra nisi. Cras id nisl imperdiet, efficitur libero consequat, tincidunt mauris. Cras non dolor non orci fermentum pharetra. Aenean sapien nunc, cursus vel eros eget, sollicitudin pellentesque tellus. Donec vitae mollis metus. Sed vitae tortor nec eros sagittis dignissim eu sed est. Sed ut neque euismod, eleifend lorem eu, condimentum nisi. Aenean ullamcorper auctor nunc, vitae luctus nunc facilisis sed. Duis vestibulum viverra tempor. Sed facilisis ex eu dapibus cursus. Interdum et malesuada fames ac ante ipsum primis in faucibus. Vivamus scelerisque pretium risus, et tincidunt augue blandit et. Aliquam rutrum massa laoreet dui iaculis, et sagittis magna consequat. Cras gravida euismod auctor. Pellentesque at vestibulum diam. Nullam consectetur elementum tincidunt. Praesent semper tincidunt purus nec feugiat. Nullam pellentesque, ex ac gravida fermentum, mauris velit fringilla velit, vitae vestibulum risus mauris vitae orci. Maecenas eget dolor neque. Nullam pulvinar non purus suscipit iaculis. Sed tempus justo sit amet mauris rhoncus imperdiet. Aliquam erat volutpat. Suspendisse quis massa rhoncus est tempus posuere eget eget nunc. Praesent scelerisque, urna scelerisque mattis condimentum, lacus ipsum vestibulum enim, at pulvinar purus justo nec eros. Mauris augue purus, porta vel blandit sed, tristique ut magna. Quisque non porttitor elit. Proin mollis condimentum eleifend. Donec sed leo vel massa semper elementum. Maecenas ac orci sapien. Donec porttitor vitae augue ut euismod. Ut sed lectus velit. Cras a lorem dignissim justo fringilla rhoncus. Maecenas sit amet urna ligula. Sed enim enim, ultrices a volutpat nec, luctus at erat. Integer lacinia dui fermentum ante elementum, ut pharetra nisl gravida. Sed posuere ex lorem, vitae euismod sem vehicula quis. Mauris in ultricies massa, sagittis egestas velit. Nulla vulputate purus quis magna semper, ut gravida felis vestibulum. Vestibulum volutpat id nisl dapibus mollis. Vestibulum dictum euismod velit, sit amet porta justo dapibus in. Phasellus rhoncus risus odio, sit amet ultricies risus pulvinar ullamcorper. Sed volutpat, enim nec ornare pharetra, nibh velit venenatis nunc, ut condimentum est lectus eu lorem. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.",
+      "status": "published",
+      "title": "My Fifty One Post",
+      "user": {
+        "name": "Jochal51"
+      },
+      "userId": "9a79a373-4ac4-43c7-b24d-79307293d2ca"
+    },
+    {
+      "createdAt": "2026-01-19T06:26:00.482Z",
+      "deletedAt": null,
+      "id": "2cbedb13-5e52-47c4-81fa-1d72bf48df18",
+      "updatedAt": "2026-01-19T06:26:00.482Z",
+      "content": "Yang nge-rick roll... gue santet supaya kasur lu selalu panas pas malem >:D",
+      "status": "published",
+      "title": ":)",
+      "user": {
+        "name": "NA"
+      },
+      "userId": "d66d6240-20ae-4e8a-8ac1-20b4442f9ec3"
+    },
+    {
+      "createdAt": "2026-01-19T06:47:55.377Z",
+      "deletedAt": null,
+      "id": "8871ea23-6152-4af0-9a51-190bf88cc310",
+      "updatedAt": "2026-01-19T06:47:55.377Z",
+      "content": "Review Nothing CMF Buds Pro 2",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "Jaysen"
+      },
+      "userId": "3d5ad39d-cb90-4f7a-9293-f1bb36e4a344"
+    },
+    {
+      "createdAt": "2026-01-19T12:15:36.698Z",
+      "deletedAt": null,
+      "id": "e10f95b9-0505-46c4-a9ac-f92d880d9bd2",
+      "updatedAt": "2026-01-19T12:15:36.698Z",
+      "content": "haii haii.",
+      "status": "published",
+      "title": "Test post",
+      "user": {
+        "name": "thasya"
+      },
+      "userId": "95e64142-d860-447b-ba16-1cf684b96d21"
+    },
+    {
+      "createdAt": "2026-01-19T13:57:10.643Z",
+      "deletedAt": null,
+      "id": "27f83e71-ffa2-4b35-9118-3ff58e4ce500",
+      "updatedAt": "2026-01-19T13:57:10.643Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "test"
+      },
+      "userId": "11b97c1f-7c04-40ec-ba74-9b1d0ae3f0ba"
+    },
+    {
+      "createdAt": "2026-01-19T14:00:05.990Z",
+      "deletedAt": null,
+      "id": "99445640-8f64-4871-aa5a-802b045c26e2",
+      "updatedAt": "2026-01-19T14:00:05.990Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "test"
+      },
+      "userId": "11b97c1f-7c04-40ec-ba74-9b1d0ae3f0ba"
+    },
+    {
+      "createdAt": "2026-01-19T14:48:09.353Z",
+      "deletedAt": null,
+      "id": "2fe9705a-1ef0-46d5-ab85-0d872c42f898",
+      "updatedAt": "2026-01-19T14:48:09.353Z",
+      "content": "hi ini jennie bye.",
+      "status": "published",
+      "title": "post tugas",
+      "user": {
+        "name": "jenn"
+      },
+      "userId": "2038e09d-cdeb-42fd-856d-1ec1dcbd3494"
+    },
+    {
+      "createdAt": "2026-01-19T16:04:00.441Z",
+      "deletedAt": null,
+      "id": "4e7aa2ed-248f-4009-a8c2-4c1bbf899e34",
+      "updatedAt": "2026-01-19T16:04:00.441Z",
+      "content": "Ini adalah hasil post yang dipublish oleh Jordan Alexander Suwito dengan NIM 1124008 untuk memenuhi penilaian Tugas Rest API. Terima kasih atas perhatian dan dukungannya.",
+      "status": "published",
+      "title": "Tugas Rest API",
+      "user": {
+        "name": "Jordan Suwito"
+      },
+      "userId": "8859a9e6-22c9-44cf-8015-3271f456b829"
+    },
+    {
+      "createdAt": "2026-01-22T07:28:39.541Z",
+      "deletedAt": null,
+      "id": "30978590-4957-45cd-ac93-66a9760c3b28",
+      "updatedAt": "2026-01-22T07:28:39.541Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "Try 1",
+      "user": {
+        "name": "David Ezer"
+      },
+      "userId": "6cafbd6d-cd60-4432-bd85-e8e346f86a35"
+    },
+    {
+      "createdAt": "2026-01-20T02:59:29.785Z",
+      "deletedAt": null,
+      "id": "2dfb7969-2fed-4515-98e3-eba69d987272",
+      "updatedAt": "2026-01-20T02:59:29.785Z",
+      "content": "Post Pertama, Hello World!",
+      "status": "published",
+      "title": "First Post",
+      "user": {
+        "name": "Steven William"
+      },
+      "userId": "9a157dbf-b24c-44aa-9bf8-ae08984b8892"
+    },
+    {
+      "createdAt": "2026-01-22T09:14:02.047Z",
+      "deletedAt": null,
+      "id": "b5e3a41d-fe68-478d-a862-bd201f7e1d33",
+      "updatedAt": "2026-01-22T09:14:02.047Z",
+      "content": "lorep ipsum hmm.. lanjutannya apa ya",
+      "status": "published",
+      "title": "post dari Evan 1124012",
+      "user": {
+        "name": "haha"
+      },
+      "userId": "897462af-3c95-4fac-8ffb-fb8ad02ccd79"
+    },
+    {
+      "createdAt": "2026-01-22T11:00:41.555Z",
+      "deletedAt": null,
+      "id": "e1453ebf-017b-447f-b870-a882aaf29702",
+      "updatedAt": "2026-01-22T11:00:41.555Z",
+      "content": "Post ini dibuat oleh Jordan E",
+      "status": "published",
+      "title": "Tugas REST API",
+      "user": {
+        "name": "Jordan 23"
+      },
+      "userId": "bf183e42-7832-4b5b-aa17-f8e59360cffe"
+    },
+    {
+      "createdAt": "2026-01-22T11:47:41.612Z",
+      "deletedAt": null,
+      "id": "9c7753c2-7ba2-4fdd-bf4a-0a5179c663a3",
+      "updatedAt": "2026-01-22T11:47:41.612Z",
+      "content": "Tapi bukan yang buat dihapus",
+      "status": "published",
+      "title": "Tugas REST API Lagi",
+      "user": {
+        "name": "Jordan 23"
+      },
+      "userId": "bf183e42-7832-4b5b-aa17-f8e59360cffe"
+    },
+    {
+      "createdAt": "2026-01-19T07:39:08.405Z",
+      "deletedAt": null,
+      "id": "f56712e1-ef24-4d4b-9f19-9918d46b47bf",
+      "updatedAt": "2026-01-19T09:39:08.405Z",
+      "content": "Jenni, mau jadi pacarku ga?",
+      "status": "published",
+      "title": "Surat cinta untuk Jenni",
+      "user": {
+        "name": "penggemar rahasia"
+      },
+      "userId": "55453a10-2727-4c07-9046-3a64a9764326"
+    },
+    {
+      "createdAt": "2026-01-22T04:25:15.819Z",
+      "deletedAt": null,
+      "id": "7954a2ef-dfdb-41d9-9c21-37b8f900a711",
+      "updatedAt": "2026-01-22T04:25:15.819Z",
+      "content": "This is the post content. by Fil",
+      "status": "published",
+      "title": "My First Post",
+      "user": {
+        "name": "Filbert"
+      },
+      "userId": "85f27ac2-9989-4d93-ba46-504a045c127f"
+    },
+    {
+      "createdAt": "2026-01-22T13:19:08.551Z",
+      "deletedAt": null,
+      "id": "440577c5-3444-4e1f-bdee-805ab9bcf2e9",
+      "updatedAt": "2026-01-22T13:19:08.551Z",
+      "content": "Ini tugassssss!!! ",
+      "status": "published",
+      "title": "Tugas REST API Vincentius Bryan",
+      "user": {
+        "name": "VB"
+      },
+      "userId": "dd6dec61-a855-40ad-bf55-25613a102dc6"
+    },
+    {
+      "createdAt": "2026-01-22T13:53:05.547Z",
+      "deletedAt": null,
+      "id": "aff2880f-fc5b-4276-aa57-13212f366b13",
+      "updatedAt": "2026-01-22T13:53:05.547Z",
+      "content": "Gaakan di delete",
+      "status": "published",
+      "title": "Nathalie - Tugas 1",
+      "user": {
+        "name": "Nathalie Tantiwijaya"
+      },
+      "userId": "d9d90cf6-1e28-4720-b40a-385956963f10"
+    },
+    {
+      "createdAt": "2026-01-22T14:09:22.234Z",
+      "deletedAt": null,
+      "id": "ffbbf80d-c5ed-47d8-bc0a-7d10f68fa8b3",
+      "updatedAt": "2026-01-22T14:09:22.234Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "Bentol",
+      "user": {
+        "name": "Ben"
+      },
+      "userId": "80b5d514-4031-4fa8-ab3f-3b5ea8f52e67"
+    },
+    {
+      "createdAt": "2026-01-22T14:25:36.997Z",
+      "deletedAt": null,
+      "id": "c8c29510-0e13-420b-94e1-891b27cc80fd",
+      "updatedAt": "2026-01-22T14:25:36.997Z",
+      "content": "This is the post content.",
+      "status": "published",
+      "title": "Buat ngumpulin tugas aja",
+      "user": {
+        "name": "Marvel Nathanael Lie"
+      },
+      "userId": "79c51ed1-2e16-4319-bef3-3cfbd7a6c682"
+    },
+    {
+      "createdAt": "2026-01-22T18:36:33.994Z",
+      "deletedAt": null,
+      "id": "4562b952-127c-4c55-90bd-48b5e1d9ef14",
+      "updatedAt": "2026-01-22T18:36:33.994Z",
+      "content": "Created via Postman",
+      "status": "published",
+      "title": "Assignment Post (Varel)",
+      "user": {
+        "name": "Varel"
+      },
+      "userId": "c096ad61-be5f-4a30-8291-12bc2c90c792"
+    },
+    {
+      "createdAt": "2026-01-23T00:27:56.473Z",
+      "deletedAt": null,
+      "id": "62ac67ce-3540-499c-82a6-f0a284607086",
+      "updatedAt": "2026-01-23T00:27:56.473Z",
+      "content": "lorep ipsum hmm.. lanjutannya apa ya",
+      "status": "published",
+      "title": "post dari Evan 1124012",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-02-18T06:47:47.301Z",
+      "deletedAt": null,
+      "id": "437ca9cd-9d86-4e8f-a437-8cfffdf146c9",
+      "updatedAt": "2026-02-18T12:58:42.971Z",
+      "content": "bisa diedit / delete ga? BISAAA",
+      "status": "published",
+      "title": "Nath 18/02/26",
+      "user": {
+        "name": "Nathalie Tantiwijaya"
+      },
+      "userId": "d9d90cf6-1e28-4720-b40a-385956963f10"
+    },
+    {
+      "createdAt": "2026-01-19T05:51:21.495Z",
+      "deletedAt": null,
+      "id": "c64f3d0d-2a6a-43c9-9246-2a970da9a244",
+      "updatedAt": "2026-02-18T16:31:57.224Z",
+      "content": "new dolor sit atm",
+      "status": "published",
+      "title": "updated lorem ipsum!",
+      "user": {
+        "name": "Garry Chandra"
+      },
+      "userId": "ce3e59be-ce60-40dd-9da4-7105ae1355ef"
+    },
+    {
+      "createdAt": "2026-02-18T16:11:18.039Z",
+      "deletedAt": null,
+      "id": "6c7fec20-b618-4465-9e54-5ebd024c730f",
+      "updatedAt": "2026-02-23T02:50:51.938Z",
+      "content": "lorem ipsum",
+      "status": "published",
+      "title": "akan di delete",
+      "user": {
+        "name": "Garry Chandra"
+      },
+      "userId": "ce3e59be-ce60-40dd-9da4-7105ae1355ef"
+    },
+    {
+      "createdAt": "2026-02-23T04:01:35.476Z",
+      "deletedAt": null,
+      "id": "2012d950-225d-4556-a75c-77ff1a869b81",
+      "updatedAt": "2026-02-23T04:01:35.476Z",
+      "content": "smangat kuis",
+      "status": "published",
+      "title": "another post",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-02-23T05:21:42.563Z",
+      "deletedAt": null,
+      "id": "f927d8d4-92ce-4594-8fe8-1bc18a02cc18",
+      "updatedAt": "2026-02-23T05:21:42.563Z",
+      "content": "coba",
+      "status": "published",
+      "title": "post dari Evan 1124012 yang kedua",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-02-26T15:19:10.943Z",
+      "deletedAt": null,
+      "id": "2a58c032-9bad-4bd2-b89c-9448c23baef9",
+      "updatedAt": "2026-02-26T15:19:10.943Z",
+      "content": "plas",
+      "status": "published",
+      "title": "plis",
+      "user": {
+        "name": "Josh Doe"
+      },
+      "userId": "4f6b2df7-333c-40c5-a6d6-2fbc8ff59ad6"
+    },
+    {
+      "createdAt": "2026-02-26T15:20:03.362Z",
+      "deletedAt": null,
+      "id": "72c06abb-341c-4172-a4df-4a1ec735dc20",
+      "updatedAt": "2026-02-26T15:20:03.362Z",
+      "content": "plas",
+      "status": "published",
+      "title": "plis",
+      "user": {
+        "name": "Josh Doe"
+      },
+      "userId": "4f6b2df7-333c-40c5-a6d6-2fbc8ff59ad6"
+    },
+    {
+      "createdAt": "2026-02-25T07:51:49.860Z",
+      "deletedAt": null,
+      "id": "ab3c2567-42dd-4f01-bf80-6ede1eb87673",
+      "updatedAt": "2026-02-26T14:25:14.021Z",
+      "content": "Saya Jordan mengaku mengerjakan Modul 3 PBP pada saat mata kuliah Kapita Selekta sedang berlangsung",
+      "status": "published",
+      "title": "Modul 3 PBP waktu Kapsel",
+      "user": {
+        "name": "Jordan Suwito"
+      },
+      "userId": "8859a9e6-22c9-44cf-8015-3271f456b829"
+    },
+    {
+      "createdAt": "2026-03-06T00:37:06.576Z",
+      "deletedAt": null,
+      "id": "38ed3efd-b718-4e11-9616-e98b416f1c12",
+      "updatedAt": "2026-03-06T00:39:31.359Z",
+      "content": "persiapan uts",
+      "status": "published",
+      "title": "title baru oleh Evan",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-03-06T00:56:45.172Z",
+      "deletedAt": null,
+      "id": "0e4c1c29-5d25-4e4f-b8a8-543ca0792c40",
+      "updatedAt": "2026-03-06T00:56:45.172Z",
+      "content": "11",
+      "status": "published",
+      "title": "cek",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-04-11T10:50:36.432Z",
+      "deletedAt": null,
+      "id": "11bd6379-86b7-4c9b-836a-1189694ce280",
+      "updatedAt": "2026-04-11T10:50:36.432Z",
+      "content": "konten",
+      "status": "published",
+      "title": "haii",
+      "user": {
+        "name": "evan ashley"
+      },
+      "userId": "e7d1ca21-0082-4d84-a420-696715f10815"
+    },
+    {
+      "createdAt": "2026-02-26T18:30:44.659Z",
+      "deletedAt": null,
+      "id": "07b906aa-741d-4174-97c8-8040182dc99f",
+      "updatedAt": "2026-02-26T18:51:52.260Z",
+      "content": "Saya hari ini tepatnya Kamis, 26 Februari 2026, telah tertidur selama kurang lebih 6 jam, yaitu dari pukul 15:00 WIB sampai 21:00 WIB",
+      "status": "published",
+      "title": "Ketiduran 6 Jam Lagi",
+      "user": {
+        "name": "Jordan Suwito"
+      },
+      "userId": "8859a9e6-22c9-44cf-8015-3271f456b829"
+    },
+    {
+      "createdAt": "2026-02-27T02:14:38.452Z",
+      "deletedAt": null,
+      "id": "42a6984d-5119-4c09-9aa7-bb77ca69db30",
+      "updatedAt": "2026-02-27T02:15:13.685Z",
+      "content": "nyobain yg hooks (edited)",
+      "status": "published",
+      "title": "27 Feb 2026",
+      "user": {
+        "name": "Nathalie Tantiwijaya"
+      },
+      "userId": "d9d90cf6-1e28-4720-b40a-385956963f10"
+    }
+  ]
+}
